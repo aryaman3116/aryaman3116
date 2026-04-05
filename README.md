@@ -1,4 +1,10 @@
-## Hi there 👋
+# Hi there, I'm [Your Name]! 👋
+
+- 🎓 BCA Specialization in AI & Data Science (Starting July 2024)
+- 🐍 Skilled in Python & SQL (CBSE IP Background)
+- 📊 Interested in Data Analytics and Machine Learning
+- 📫 How to reach me: [Your Email]
+- ## Hi there 👋
 
 <!--
 **aryaman3116/aryaman3116** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
